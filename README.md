@@ -1,3 +1,4 @@
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:5c2a4f,100:ff79c6&height=200&section=header&text=Beatriz%20Gonsalves&fontSize=48&fontColor=faebd7&animation=fadeIn&fontAlignY=38" />
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF79C6&center=true&vCenter=true&width=600&lines=Oii!+me+chamo+Beatriz+%F0%9F%91%8B;Estagi%C3%A1ria+em+Dev+%F0%9F%92%BB;Gest%C3%A3o+de+TI+%E2%80%A2+Fatec+Barueri+%F0%9F%8E%93;Sempre+aprendendo+algo+novo+%F0%9F%8C%B8" />
