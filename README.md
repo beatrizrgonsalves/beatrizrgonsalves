@@ -1,15 +1,13 @@
-## Olá, sou a Beatriz 
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF79C6&center=true&vCenter=true&width=600&lines=Oii!+me+chamo+Beatriz+%F0%9F%91%8B;Estagi%C3%A1ria+em+Dev+%F0%9F%92%BB;Gest%C3%A3o+de+TI+%E2%80%A2+Fatec+Barueri+%F0%9F%8E%93;Sempre+aprendendo+algo+novo+%F0%9F%8C%B8" />
+</p>
 
 <div>
   <a href="https://github.com/beatrizrgonsalves">
     <img height="180" src="https://github-readme-stats-alpha-ten-78.vercel.app/api?username=beatrizrgonsalves&theme=synthwave&show_icons=true"/>
-    <img height="180" src="https://github-readme-stats-alpha-ten-78.vercel.app/api/top-langs/?username=beatrizrgonsalves&layout=compact&langs_count=16&theme=synthwave"/>
-  </a>
+     </a>
 </div>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=beatrizrgonsalves&theme=synthwave&hide_border=true" />
-</p>
 
 <div style="display: inline_block"><br>
   <img align="center" alt="Bea-SQL" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg">
@@ -32,3 +30,4 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/beatrizrgonsalves/beatrizrgonsalves/output/snake.svg" />
   <img alt="cobrinha" src="https://raw.githubusercontent.com/beatrizrgonsalves/beatrizrgonsalves/output/snake.svg" />
 </picture>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ff79c6,100:5c2a4f&height=120&section=footer" />
