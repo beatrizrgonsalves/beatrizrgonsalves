@@ -1,16 +1,24 @@
-## Hi there 👋
+## Olá, sou a Beatriz 👋
 
-<!--
-**beatrizrgonsalves/beatrizrgonsalves** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div>
+  <a href="https://github.com/beatrizrgonsalves">
+    <img height="180" src="https://github-readme-stats-alpha-ten-78.vercel.app/api?username=beatrizrgonsalves&theme=synthwave&show_icons=true"/>
+    <img height="180" src="https://github-readme-stats-alpha-ten-78.vercel.app/api/top-langs/?username=beatrizrgonsalves&layout=compact&langs_count=16&theme=synthwave"/>
+  </a>
+</div>
 
-Here are some ideas to get you started:
+<div style="display: inline_block"><br>
+  <img align="center" alt="Bea-SQL" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg">
+   <img align="center" alt="Bea-python" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />
+     <img  align="center" alt="Bea-java" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" />
+    <img align="center" alt="Bea-vscode" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" />      
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##
+
+  <div> 
+  <a href="https://instagram.com/beagonsalvess" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
+  <a href = "mailto:bia.gonsalves2007@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=rose" target="_blank"></a>
+  <a href="www.linkedin.com/in/beatriz-gonsalves-127b57365" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedln&logoColor=white" target="_blank"></a> 
+  
+</div>
