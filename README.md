@@ -21,8 +21,8 @@
 
   <div> 
   <a href="https://instagram.com/beagonsalvess" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "emailto:bia.gonsalves2007@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=rose" target="_blank"></a>
-  <a href="www.linkedin.com/in/beatriz-gonsalves-127b57365" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedln&logoColor=white" target="_blank"></a> 
+  <a href = "mailto:bia.gonsalves2007@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=rose" target="_blank"></a>
+  <a href="https://www.linkedin.com/in/beatriz-gonsalves-127b57365" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
   
 </div>
 
