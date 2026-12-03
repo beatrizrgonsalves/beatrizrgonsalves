@@ -9,20 +9,20 @@
   <a href="mailto:bia.gonsalves2007@gmail.com"><img src="https://img.shields.io/badge/Gmail-ff79c6?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-##  Sobre mim | About me
+## -> Sobre mim | About me
 
 - 💻 Estagiária em **Desenvolvimento**, trabalhando com sistemas web e banco de dados | Development Intern, working with web systems and databases
 - 🎓 Estudante de **Gestão da Tecnologia da Informação** na **Fatec Barueri** | Student of **Information Technology Management** at **Fatec Barueri**
 - 📊 Gosto de unir **processos de negócio** e **dados**: entender como uma empresa funciona e usar tecnologia para melhorar | I enjoy combining **business processes** and **data**: understanding how a company works and using technology to improve it
 - 📫 Fale comigo pelo | Contact me on [LinkedIn](https://www.linkedin.com/in/beatriz-gonsalves-127b57365)  
 
-##  Projetos em destaque | Featured projects
+## -> Projetos em destaque | Featured projects
 
 | Projeto (Project) | O que é (What is it) | Tecnologias (Technologies) |
 | --- | --- | --- |
 | 📸 [**INNOVARE**](https://github.com/beatrizrgonsalves/INNOVARE) | Análise e otimização dos processos de uma empresa de fotografia escolar: mapeamento AS-IS, proposta TO-BE e requisitos de um sistema integrador com foco em LGPD / Analysis and optimization of the processes of a school photography company: AS-IS mapping, TO-BE proposal, and requirements for an integrated system with a focus on LGPD (Brazilian General Data Protection Law) | BPMN · Draw.io · DER |
 
-##  Tecnologias e ferramentas | Technologies and tools
+## -> Tecnologias e ferramentas | Technologies and tools
 
 <p>
   <img alt="SQL" title="SQL" height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azuresqldatabase/azuresqldatabase-original.svg" />
@@ -35,7 +35,7 @@
 
 
 
-##  Estatísticas | Statistics
+## -> Estatísticas | Statistics
 
 <p>
   <img height="170" src="https://github-readme-stats-alpha-ten-78.vercel.app/api?username=beatrizrgonsalves&theme=synthwave&show_icons=true&count_private=true&hide_border=true" />
